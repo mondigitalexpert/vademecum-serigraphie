@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vademecum de sérigraphie papier</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+            @bottom-center {
+                content: "Page " counter(page) " sur " counter(pages);
+                font-size: 10pt;
+                color: #666;
+            }
+        }
+        
+        body {
+            font-family: 'DejaVu Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            font-size: 11pt;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 28pt;
+            text-align: center;
+            margin-bottom: 10pt;
+            page-break-after: avoid;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 20pt;
+            margin-top: 20pt;
+            margin-bottom: 10pt;
+            border-bottom: 2pt solid #667eea;
+            padding-bottom: 5pt;
+            page-break-after: avoid;
+        }
+        
+        h3 {
+            color: #764ba2;
+            font-size: 16pt;
+            margin-top: 15pt;
+            margin-bottom: 8pt;
+            page-break-after: avoid;
+        }
+        
+        p {
+            margin-bottom: 10pt;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 10pt 0;
+            padding-left: 20pt;
+        }
+        
+        li {
+            margin-bottom: 5pt;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 15pt auto;
+            page-break-inside: avoid;
+        }
+        
+        .intro {
+            text-align: center;
+            font-style: italic;
+            margin: 20pt 0;
+            padding: 15pt;
+            background: #f8f9fa;
+            border-radius: 5pt;
+        }
+        
+        .video-link {
+            display: block;
+            background: #667eea;
+            color: white;
+            padding: 10pt;
+            margin: 10pt 0;
+            text-decoration: none;
+            border-radius: 5pt;
+            text-align: center;
+            font-weight: bold;
+            page-break-inside: avoid;
+        }
+        
+        .important {
+            background: #fff3cd;
+            border-left: 4pt solid #ffc107;
+            padding: 10pt;
+            margin: 10pt 0;
+            page-break-inside: avoid;
+        }
+        
+        .important::before {
+            content: "⚠ Important : ";
+            font-weight: bold;
+        }
+        
+        .tip {
+            background: #d1ecf1;
+            border-left: 4pt solid #17a2b8;
+            padding: 10pt;
+            margin: 10pt 0;
+            page-break-inside: avoid;
+        }
+        
+        .tip::before {
+            content: "💡 Astuce : ";
+            font-weight: bold;
+        }
+        
+        blockquote {
+            background: #f8f9fa;
+            border-left: 4pt solid #667eea;
+            padding: 10pt;
+            margin: 10pt 0;
+            font-style: italic;
+            page-break-inside: avoid;
+        }
+        
+        .resource-card {
+            background: #667eea;
+            color: white;
+            padding: 15pt;
+            margin: 10pt 0;
+            border-radius: 5pt;
+            page-break-inside: avoid;
+        }
+        
+        .resource-card h4 {
+            margin-top: 0;
+            font-size: 14pt;
+        }
+        
+        .resource-card a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .toc {
+            page-break-after: always;
+            margin: 20pt 0;
+        }
+        
+        .toc h2 {
+            text-align: center;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .toc li {
+            margin: 8pt 0;
+            font-size: 12pt;
+        }
+        
+        .cover {
+            text-align: center;
+            page-break-after: always;
+            padding-top: 100pt;
+        }
+        
+        .cover h1 {
+            font-size: 36pt;
+            margin-bottom: 20pt;
+        }
+        
+        .cover p {
+            font-size: 16pt;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="cover">
+        <h1>🎨 Vademecum de<br>sérigraphie papier</h1>
+        <p>Un guide complet pour débuter en sérigraphie DIY</p>
+        <p style="margin-top: 50pt; font-size: 12pt;">Enrichi avec des ressources vidéo et illustrations</p>
+    </div>
+    
+    <div class="toc">
+        <h2>Table des matières</h2>
+        <ul>
+            <li>1. Introduction</li>
+            <li>2. Le nécessaire de base</li>
+            <li>3. L'écran</li>
+            <li>4. La raclette d'enduction</li>
+            <li>5. Création du typon</li>
+            <li>6. Insolation de l'écran</li>
+            <li>7. Préparation de l'encre et impression</li>
+            <li>8. Ressources complémentaires</li>
+        </ul>
+    </div>
+    
+    <h2>1. Introduction</h2>
+    <div class="intro">
+        <p>La <strong>sérigraphie</strong> (du latin <em>sericum</em> la soie et du grec <em>graphein</em> l'écriture) est une technique d'imprimerie qui utilise des pochoirs (à l'origine sur écran de soie) interposés entre l'encre et le support. Un alliage parfait entre art, graphisme et bricolage...</p>
+    </div>
+    
+    <a href="https://www.youtube.com/watch?v=eeQqGyGJW4w" class="video-link">
+        ▶ Vidéo d'introduction : J'apprends à faire de la sérigraphie !
+    </a>
+    
+    <h2>2. Le nécessaire de base</h2>
+    
+    <h3>Matériel requis</h3>
+    <p>Voici une liste du matériel de base pour débuter en sérigraphie papier :</p>
+    
+    <ul>
+        <li>Écran (cadre avec toile tendue)</li>
+        <li>Projecteurs ou ampoule insoleuse</li>
+        <li>Photo émulsion résistante à l'eau</li>
+        <li>Racle d'enduction</li>
+        <li>Racle d'impression</li>
+        <li>Bouche-pore (facultatif)</li>
+        <li>Pots d'encre</li>
+        <li>Dégraissant, dégraveur</li>
+        <li>Bande de masquage, spatule, brosse</li>
+    </ul>
+    
+    <img src="images/hv6SHZrBrp5M.webp" alt="Matériel de sérigraphie" style="max-width: 60%;">
+    
+    <h3>Où acheter ?</h3>
+    <div class="resource-card">
+        <h4>Fournisseurs recommandés</h4>
+        <p><strong>Neuf :</strong> <a href="https://www.serigraphie-boutique.fr/">Sérigraphie Boutique</a></p>
+        <p><strong>Occasion & DIY :</strong> <a href="https://seri-suisse.com">Seri-Suisse</a></p>
+    </div>
+    
+    <div class="important">
+        Faites attention à l'état du matériel d'occasion, en particulier les écrans qui peuvent avoir des mailles bouchées.
+    </div>
+    
+    <h3>Aménagement de l'espace</h3>
+    <p>Il est recommandé de travailler dans une "chambre noire" ou de construire une boîte noire sous votre table d'impression. Un point d'eau avec une douchette est idéal pour le nettoyage.</p>
+    
+    <h2>3. L'écran</h2>
+    <p>L'écran est l'élément central de la sérigraphie. Il est constitué d'un cadre en bois ou en aluminium sur lequel est tendue une toile. L'aluminium est plus durable car il résiste mieux à l'eau.</p>
+    
+    <img src="images/ewIR8m3n2Yqe.jpg" alt="Cadre en alu pour sérigraphie" style="max-width: 70%;">
+    
+    <h3>La maille</h3>
+    <p>La finesse de la maille (exprimée en 'T') détermine la quantité d'encre qui passe sur le support. Plus le chiffre est élevé, plus la maille est fine, ce qui est idéal pour les détails. Pour les encres à l'eau, on utilise généralement une maille allant jusqu'à 77T.</p>
+    
+    <a href="https://www.youtube.com/watch?v=3kF4iose4i4" class="video-link">
+        ▶ Vidéo : Choisir son cadre et le préparer
+    </a>
+    
+    <h3>Construction du poste de sérigraphie</h3>
+    <p>Vous pouvez fabriquer votre propre poste de sérigraphie. Voici un guide détaillé :</p>
+    
+    <blockquote>
+        <strong>Tutoriel complet :</strong> <a href="https://ateliersdiy.fr/dossier-comment-construire-un-atelier-de-serigraphie/">Construire un atelier de sérigraphie</a>
+    </blockquote>
+    
+    <img src="images/rVwjLTp1JxXk.jpg" alt="Table d'impression DIY" style="max-width: 80%;">
+    
+    <h2>4. La raclette d'enduction</h2>
+    <p>La racle d'enduction sert à appliquer l'émulsion photosensible sur l'écran. Elle doit être légèrement plus petite que la largeur intérieure de votre cadre.</p>
+    
+    <h3>L'étape d'encollage (dans l'obscurité)</h3>
+    <p>L'enduction de l'écran avec l'émulsion est une étape cruciale qui doit se faire à l'abri de la lumière UV.</p>
+    
+    <a href="https://www.youtube.com/embed/nLas8l1oNCg" class="video-link">
+        ▶ Vidéo : Sérigraphier chez soi, l'enduction de l'écran
+    </a>
+    
+    <ol>
+        <li>Vérifier que l'écran est parfaitement propre, sans gras, sans reste d'encre, dépoussiéré</li>
+        <li>Poser le cadre à la verticale ou légèrement de biais sur un support stable</li>
+        <li>Déposer une quantité suffisante de photo-émulsion dans la racle</li>
+        <li>Appliquer la raclette contre l'écran et remonter jusqu'au bord haut</li>
+        <li>Répéter l'opération du côté intérieur pour un encollage 1+1</li>
+        <li>Déposer l'écran à l'horizontale dans un endroit ne dépassant pas 30°C</li>
+        <li>Nettoyer la raclette immédiatement à l'eau</li>
+        <li>Laisser sécher 24 heures minimum dans le noir total</li>
+    </ol>
+    
+    <a href="https://www.youtube.com/watch?v=43EosD2eXUw" class="video-link">
+        ▶ Tutoriel : Successfully Coat a Screen
+    </a>
+    
+    <h2>5. Création du typon</h2>
+    <p>Le typon est le film transparent sur lequel est imprimé votre motif en noir opaque. Il sert de "négatif" lors de l'insolation.</p>
+    
+    <blockquote>
+        <strong>Tutoriel vidéo :</strong> <a href="https://fabmanager.simplon.co/#!/projects/serigraphie-quadrichromie-sans-insoleuse">Créer les calques CMJN sur Photoshop</a>
+    </blockquote>
+    
+    <div class="tip">
+        Il est recommandé de mettre des repères sur le visuel original, surtout s'il y a plusieurs passages de couleur.
+    </div>
+    
+    <h2>6. Insolation de l'écran</h2>
+    <p>L'insolation est le processus qui consiste à exposer l'écran enduit à une source de lumière UV pour durcir l'émulsion. Les zones masquées par le noir du typon resteront solubles à l'eau.</p>
+    
+    <img src="images/3Co2ygmA7uwU.jpg" alt="Chassis d'insolation UV" style="max-width: 70%;">
+    
+    <a href="https://www.youtube.com/embed/xBxjrXcUSPk" class="video-link">
+        ▶ Vidéo : How to Expose a Screen
+    </a>
+    
+    <h3>Processus d'insolation</h3>
+    <ol>
+        <li>Allumer l'ampoule et la laisser monter en luminosité</li>
+        <li>Retirer le carton de protection</li>
+        <li>Laisser insoler entre 5 et 8 minutes selon les conditions</li>
+        <li>Éteindre la lampe et passer immédiatement l'écran sous l'eau tiède (max 37°C)</li>
+        <li>S'aider d'une éponge pour accélérer le dépouillement</li>
+        <li>Laisser sécher l'écran avant de passer à l'impression</li>
+    </ol>
+    
+    <a href="https://www.youtube.com/watch?v=fsVf58lh0vg" class="video-link">
+        ▶ Vidéo : Comment fonctionne un châssis d'insolation
+    </a>
+    
+    <div class="tip">
+        Certains audacieux insolent leur cadre directement au contact des rayons du soleil !
+    </div>
+    
+    <h2>7. Préparation de l'encre et impression</h2>
+    
+    <h3>Les encres à l'eau</h3>
+    <p>Les encres à l'eau sont faciles à utiliser et à nettoyer. Elles sont disponibles en plusieurs couleurs et peuvent être mélangées pour créer vos propres teintes.</p>
+    
+    <img src="images/ckDGa4KiF4rU.webp" alt="Encres à l'eau pour sérigraphie" style="max-width: 60%;">
+    
+    <h3>La technique de raclage</h3>
+    <p>La racle d'impression sert à pousser l'encre à travers les mailles de l'écran pour la déposer sur le papier. Le geste doit être régulier et la pression constante.</p>
+    
+    <a href="https://www.youtube.com/embed/c5790YYYG7Y" class="video-link">
+        ▶ Vidéo : Controlling Squeegee & Ink On Screen
+    </a>
+    
+    <h3>L'impression</h3>
+    <ol>
+        <li>Déposer l'encre à l'extérieur du motif pochoir</li>
+        <li>Saisir la racle et la positionner derrière l'encre</li>
+        <li>Tirer la racle vers vous avec un angle de 45° à 80°</li>
+        <li>Maintenir une pression constante</li>
+        <li>Relever le cadre et récupérer l'impression</li>
+    </ol>
+    
+    <a href="https://www.youtube.com/watch?v=TGzxXUnj8WA" class="video-link">
+        ▶ Vidéo : La technique de la sérigraphie textile
+    </a>
+    
+    <div class="important">
+        L'encre à l'eau sèche rapidement ! Travaillez prestement mais sans précipitation.
+    </div>
+    
+    <h3>Nettoyage</h3>
+    <p>Le nettoyage de l'écran doit se faire immédiatement après l'impression pour éviter que l'encre ne sèche dans les mailles.</p>
+    
+    <a href="https://www.youtube.com/watch?v=FrO_WvdvhV0" class="video-link">
+        ▶ Vidéo : SERIGRAPHIE - TOUTES LES ÉTAPES
+    </a>
+    
+    <h2>8. Ressources complémentaires</h2>
+    
+    <div class="resource-card">
+        <h4>📚 Guides et tutoriels</h4>
+        <ul>
+            <li><a href="https://www.lisoni.com/Faire-ses-propres-serigraphies">Faire de la sérigraphie soi-même - Lisoni</a></li>
+            <li><a href="https://www.pixartprinting.fr/blog/serigraphie-faite-maison/">La sérigraphie faite maison</a></li>
+            <li><a href="https://laserigraphie.cplfabbrika.com/9372/comment-faire-de-la-serigraphie-a-la-maison/">Kits économiques pour la maison</a></li>
+        </ul>
+    </div>
+    
+    <div class="resource-card">
+        <h4>🎬 Playlists vidéo</h4>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PL7wPrTDWNWOz7Knx8147IJ-KHj0zuBcJZ">Beginner's Screen Printing Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=2cPidoXQOsc">Apprendre la sérigraphie EP1</a></li>
+            <li><a href="https://www.youtube.com/watch?v=P2JHeXCLs_s">Tout savoir sur la sérigraphie</a></li>
+        </ul>
+    </div>
+    
+    <div class="resource-card">
+        <h4>🛠️ Construction DIY</h4>
+        <ul>
+            <li><a href="https://www.youtube.com/watch?v=F79nLCj6Il8">Fabriquer une presse à sérigraphie</a></li>
+            <li><a href="https://www.youtube.com/watch?v=A1lI5mFcPNc">DIY Vacuum Table (sous £200)</a></li>
+            <li><a href="https://www.youtube.com/watch?v=t9_6cG8fCR8">Fabrication d'une table à insoler</a></li>
+            <li><a href="https://www.youtube.com/watch?v=Sr44hlGQF0w">Sérigraphie DIY sur une table à -50€</a></li>
+        </ul>
+    </div>
+    
+    <div style="margin-top: 40pt; padding: 20pt; background: #f8f9fa; border-radius: 5pt; text-align: center;">
+        <p><strong>Bonne sérigraphie !</strong></p>
+        <p style="font-size: 10pt; color: #666; margin-top: 10pt;">Ce guide a été enrichi avec des ressources vidéo et des illustrations pour faciliter votre apprentissage.</p>
+    </div>
+</body>
+</html>
+
